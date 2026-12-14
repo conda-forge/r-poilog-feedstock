@@ -3,7 +3,7 @@
 
 package:
   name: r-poilog
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 85ac1d813300b753322746bf2b7fd05d59c07c4fe01743d7238e22340ce0a6e3
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
